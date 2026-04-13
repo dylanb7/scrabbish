@@ -1,0 +1,28 @@
+name: "The Gauntlet"
+description: "Multiple constraints. One discard. Good luck."
+target_score: 400
+max_discards: 1
+is_boss: true
+
+board_width: 7
+board_height: 7
+
+rules:
+  - "letter_ban:QXZ"
+  - "minimum_vowels:2"
+  - "minimum_length:4"
+
+slots:
+  "-3,-3": "blocked"
+  "3,-3": "blocked"
+  "-3,3": "blocked"
+  "3,3": "blocked"
+  "-2,-2": "blocked"
+  "2,-2": "blocked"
+  "-2,2": "blocked"
+  "2,2": "blocked"
+  "0,0": "tw"
+  "0,-2": "dw"
+  "0,2": "dw"
+  "-2,0": "dw"
+  "2,0": "dw"

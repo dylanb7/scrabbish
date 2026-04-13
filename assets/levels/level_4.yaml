@@ -1,0 +1,25 @@
+name: "Crescendo"
+description: "Start small, build to a crescendo."
+target_score: 250
+max_discards: 2
+is_boss: true
+
+board_width: 7
+board_height: 7
+
+rules:
+  - "rising_score"
+  - "minimum_length:3"
+
+slots:
+  "-3,-3": "blocked"
+  "3,-3": "blocked"
+  "-3,3": "blocked"
+  "3,3": "blocked"
+  "0,-3": "tl"
+  "0,3": "tl"
+  "-3,0": "tl"
+  "3,0": "tl"
+  "0,0": "dw"
+  "-2,-2": "dw"
+  "2,2": "dw"

@@ -1,0 +1,18 @@
+name: "First Words"
+description: "Place words to score points. Simple as that."
+target_score: 30
+max_discards: 3
+is_boss: false
+
+board_width: 5
+board_height: 5
+
+rules: []
+
+slots:
+  "-2,-2": "blocked"
+  "2,-2": "blocked"
+  "-2,2": "blocked"
+  "2,2": "blocked"
+  "2,0": "dl"
+  "-2,0": "dl"
